@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gmail Cleaner Privacy Policy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.7;
+            color: #1a1a2e;
+            background-color: #f8f9fa;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 24px 80px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 48px;
+        }
+
+        h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #1a1a2e;
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            font-size: 0.95rem;
+            color: #6c757d;
+        }
+
+        .effective-date {
+            font-size: 0.85rem;
+            color: #6c757d;
+            margin-top: 4px;
+        }
+
+        h2 {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: #1a1a2e;
+            margin-top: 40px;
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #e9ecef;
+        }
+
+        p {
+            margin-bottom: 14px;
+            font-size: 1rem;
+            color: #333;
+        }
+
+        ul {
+            margin-bottom: 14px;
+            padding-left: 24px;
+        }
+
+        li {
+            margin-bottom: 6px;
+            font-size: 1rem;
+            color: #333;
+        }
+
+        .highlight {
+            background-color: #fff3cd;
+            padding: 16px 20px;
+            border-radius: 8px;
+            border-left: 4px solid #ffc107;
+            margin: 20px 0;
+        }
+
+        .highlight p {
+            margin-bottom: 0;
+        }
+
+        .section-note {
+            font-size: 0.9rem;
+            color: #6c757d;
+            font-style: italic;
+        }
+
+        footer {
+            margin-top: 60px;
+            padding-top: 24px;
+            border-top: 1px solid #e9ecef;
+            text-align: center;
+        }
+
+        footer p {
+            font-size: 0.85rem;
+            color: #6c757d;
+        }
+
+        a {
+            color: #0d6efd;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 24px 16px 60px;
+            }
+
+            h1 {
+                font-size: 1.6rem;
+            }
+
+            h2 {
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <header>
+            <h1>Gmail Cleaner Privacy Policy</h1>
+            <p class="subtitle">Android Application</p>
+            <p class="effective-date">Effective Date: August 23, 2026</p>
+        </header>
+
+        <p>
+            Gmail Cleaner ("the App") is an Android application that helps
+            users manage their Gmail inbox by searching for emails and performing
+            bulk actions on selected messages.
+        </p>
+        <p>
+            This Privacy Policy explains what data the App accesses, how it is
+            used, and how it is protected.
+        </p>
+
+        <h2>What the App Does</h2>
+        <p>Gmail Cleaner allows users to:</p>
+        <ul>
+            <li>Search their Gmail inbox for emails matching a keyword</li>
+            <li>View email sender, subject, date, and a short preview</li>
+            <li>Select individual emails or select all search results</li>
+            <li>Move selected emails to Trash</li>
+            <li>Archive selected emails (remove from Inbox)</li>
+            <li>Mark selected emails as Read</li>
+            <li>Load additional search results (pagination)</li>
+            <li>Disconnect their Gmail account at any time</li>
+        </ul>
+
+        <h2>Gmail Permissions Requested</h2>
+        <p>The App requests the following Gmail permission:</p>
+        <div class="highlight">
+            <p><strong>gmail.modify</strong></p>
+        </div>
+        <p>This single permission covers all App functionality:</p>
+        <ul>
+            <li>Searching emails (reading message list and metadata)</li>
+            <li>Moving emails to Trash</li>
+            <li>Archiving emails (removing INBOX label)</li>
+            <li>Marking emails as Read (removing UNREAD label)</li>
+        </ul>
+
+        <h2>Why gmail.modify Is Required</h2>
+        <p>
+            The gmail.modify permission is required because the App performs
+            both read and write operations on Gmail messages:
+        </p>
+        <ul>
+            <li>
+                <strong>READ:</strong> The App searches your inbox and displays
+                email metadata (sender, subject, date, preview snippet) so you
+                can review which emails to manage.
+            </li>
+            <li>
+                <strong>WRITE:</strong> The App moves selected emails to Trash,
+                archives them, or marks them as Read &mdash; only when you
+                explicitly select emails and confirm the action.
+            </li>
+        </ul>
+        <p>
+            A read-only permission (gmail.readonly) would not be sufficient
+            because the App needs to modify your emails based on your choices.
+        </p>
+
+        <h2>What Gmail Information Is Accessed</h2>
+        <p>When you use Gmail Cleaner, the App accesses the following Gmail data:</p>
+        <ul>
+            <li>Email sender address (From header)</li>
+            <li>Email subject line (Subject header)</li>
+            <li>Email date (Date header)</li>
+            <li>Email preview snippet (a short text summary provided by Gmail)</li>
+            <li>Message IDs (internal identifiers used to perform actions)</li>
+        </ul>
+        <p>The App does <strong>NOT</strong> access:</p>
+        <ul>
+            <li>Email body content</li>
+            <li>Email attachments</li>
+            <li>Your contact list</li>
+            <li>Your calendar</li>
+            <li>Your Google Drive files</li>
+            <li>Any other Google services</li>
+        </ul>
+
+        <h2>How Gmail Information Is Used</h2>
+        <p>Gmail data is used solely to:</p>
+        <ul>
+            <li>Display search results so you can review which emails to manage</li>
+            <li>Perform the specific actions you request (trash, archive, mark as read) on the emails you select</li>
+        </ul>
+        <p>The App does not use your Gmail data for any other purpose.</p>
+
+        <h2>Gmail Data Storage</h2>
+        <p>Gmail Cleaner does <strong>NOT</strong> store your Gmail data permanently.</p>
+        <ul>
+            <li>Email data is held in your device's memory only while the App is open and actively being used.</li>
+            <li>When you close the App, disconnect your Gmail account, or perform a new search, the previous email data is cleared from memory.</li>
+            <li>The App does not save emails to your device storage, database, or any file.</li>
+            <li>The App does not upload or transmit your Gmail data to any external server, cloud service, or third party.</li>
+        </ul>
+        <p>All Gmail data processing happens entirely on your device.</p>
+
+        <h2>Sharing with Third Parties</h2>
+        <p>Gmail Cleaner does <strong>NOT</strong> share your Gmail data with any third party.</p>
+        <ul>
+            <li>No email data is sent to external servers</li>
+            <li>No analytics services receive your Gmail content</li>
+            <li>No advertising networks have access to your email data</li>
+            <li>No data brokers or data resellers receive your information</li>
+        </ul>
+        <p>
+            The only network communication is between your device and Google's
+            Gmail API servers, which is required for the App to function.
+        </p>
+
+        <h2>Data Security</h2>
+        <p>The App protects your Gmail data through:</p>
+        <ul>
+            <li>
+                OAuth 2.0 authentication (your password is never entered in
+                the App &mdash; you sign in through Google's secure sign-in screen)
+            </li>
+            <li>All Gmail API communication occurs over encrypted HTTPS</li>
+            <li>No Gmail data is stored on disk or in any database</li>
+            <li>
+                No Gmail data leaves your device except for direct API calls
+                to Google's servers
+            </li>
+            <li>The App does not contain third-party tracking or analytics SDKs</li>
+        </ul>
+
+        <h2>Data Retention</h2>
+        <ul>
+            <li>Gmail data is retained in memory only during your active session</li>
+            <li>
+                When you disconnect your Gmail account, all cached data is
+                immediately cleared
+            </li>
+            <li>When you close the App, all cached data is cleared</li>
+            <li>The App retains no Gmail data after use</li>
+        </ul>
+
+        <h2>User Control</h2>
+        <p>You have full control over your data:</p>
+        <ul>
+            <li>You choose which emails to search for</li>
+            <li>You choose which emails to select for each action</li>
+            <li>
+                You must confirm every action (trash, archive, mark as read)
+                before it is performed
+            </li>
+            <li>
+                You can disconnect your Gmail account at any time using the
+                "Disconnect Gmail" button
+            </li>
+            <li>
+                Disconnecting immediately revokes the App's access to your Gmail
+            </li>
+        </ul>
+
+        <h2>Disconnect and Logout</h2>
+        <p>When you tap "Disconnect Gmail":</p>
+        <ul>
+            <li>The App signs out of your Google account</li>
+            <li>The App clears all cached email data from memory</li>
+            <li>The App resets to its initial state</li>
+            <li>The App can no longer access your Gmail until you sign in again</li>
+        </ul>
+        <p>
+            To fully revoke the App's access, you can also visit
+            <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">
+                Google Account Permissions
+            </a>
+            and remove Gmail Cleaner's access to your Gmail account.
+        </p>
+
+        <h2>Children's Privacy</h2>
+        <p>
+            Gmail Cleaner is not directed at children under the age of 13.
+            The App does not knowingly collect personal information from children.
+        </p>
+
+        <h2>Changes to This Privacy Policy</h2>
+        <p>
+            This Privacy Policy may be updated from time to time. Changes
+            will be reflected in the App's listing on the Google Play Store.
+            We encourage users to review this policy periodically.
+        </p>
+
+        <h2>Contact</h2>
+        <p>For questions about this Privacy Policy, please contact:</p>
+        <ul>
+            <li><strong>Developer:</strong> Abhisek Kar</li>
+            <li><strong>Email:</strong> okar47889@gmail.com</li>
+        </ul>
+
+        <footer>
+            <p>&copy; 2026 Gmail Cleaner. All rights reserved.</p>
+        </footer>
+
+    </div>
+</body>
+</html>
